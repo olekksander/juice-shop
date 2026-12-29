@@ -1,0 +1,4 @@
+{
+  "endpoint": "https://mail.example.com/v1",
+  "apiKey": "<your-api-key>"
+}
